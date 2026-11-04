@@ -4,7 +4,7 @@
 
 ## 실행하기
 
-1. Mac에서 **Xcode 16 이상**(권장: Xcode 26)으로 `breathing-ios/Soom.xcodeproj`를 엽니다.
+1. Mac에서 **Xcode 16 이상**(권장: Xcode 26)으로 저장소 루트의 `Soom.xcodeproj`를 엽니다.
 2. 왼쪽에서 `Soom` 프로젝트 → `Soom` 타깃 → **Signing & Capabilities**에서 **Team**을 내 Apple 계정으로 고릅니다.
 3. 번들 ID(`com.soom.breathing`)가 이미 쓰이고 있다는 오류가 나면 `com.내이름.soom`처럼 바꿉니다.
 4. iPhone을 연결하거나 시뮬레이터를 고르고 ▶︎(⌘R)를 누릅니다.
@@ -50,7 +50,7 @@
 ## 구조
 
 ```
-breathing-ios/
+soom-breathing/
 ├── Soom.xcodeproj          Xcode 프로젝트 (폴더 동기화 방식이라 파일을 추가하면 자동 포함)
 ├── Config/                 Info.plist(백그라운드 오디오), entitlements(HealthKit)
 ├── Soom/
@@ -74,7 +74,7 @@ breathing-ios/
 ## 테스트
 
 ```bash
-cd breathing-ios
+cd soom-breathing
 swift test            # macOS
 # Linux / Docker
 docker run --rm -v "$PWD":/src -w /src swift:6.1-noble swift test
