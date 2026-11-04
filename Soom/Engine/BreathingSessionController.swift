@@ -110,7 +110,7 @@ final class BreathingSessionController {
         state = .running
         let snap = snapshot(at: Date())
         currentKey = snap.phaseKey
-        haptics?.phaseBegan(snap.phase.kind, duration: snap.phaseRemaining, mode: prefs.hapticMode)
+        haptics?.phaseBegan(snap.phase.kind, duration: snap.phaseRemaining, mode: prefs.hapticMode, withTap: false)
         if prefs.voiceMode != .off {
             audio?.speak(snap.phase.spoken, volume: Float(prefs.cueVolume))
         }
