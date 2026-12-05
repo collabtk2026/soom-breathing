@@ -10,7 +10,7 @@
 | 앱 | SwiftUI iPhone 호흡 앱. 기능은 README의 ‘기능’ 표대로 모두 코드로 작성됨 |
 | 빌드 | ⚠️ **아직 확인 안 됨.** 지금까지는 Swift·Xcode가 없는 클라우드 환경에서 작업해서 컴파일과 테스트를 돌려 보지 못했다 |
 | 테스트 | `Tests/SoomCoreTests`에 20개 (패턴 10 · 타임라인 7 · 통계 3). 실행 결과는 아직 없음 |
-| 브랜치 | 최신 작업은 `ccr-16024f09-0oj18v`에 있다. `main`은 한 커밋 뒤처져 있다 (README 경로 수정과 진동 수정이 빠져 있음) |
+| 브랜치 | 최신 작업은 `ccr-16024f09-0oj18v`에 있다. `main`에 합치는 [PR #1](https://github.com/collabtk2026/soom-breathing/pull/1)이 열려 있다. 합치기 전까지 `main`에는 README 경로 수정, 진동 수정, 이 문서가 없다 |
 | 최소 사양 | iOS 17, iPhone 전용, Xcode 16 이상 (Liquid Glass를 보려면 Xcode 26) |
 
 ### 커밋 기록
@@ -45,7 +45,7 @@ Claude Code로 이어가려면 이 폴더에서 `claude`를 실행하고 “HAND
 - [ ] **경고 확인:** 특히 동시성(Concurrency) 관련 경고 (아래 4번 참고)
 - [ ] **시뮬레이터 실행:** 온보딩 → 홈 → 세션 → 완료 → 기록 탭 → 설정 탭 순서로 한 바퀴
 - [ ] **실제 iPhone:** 진동(두 모드), 잠금 화면에서 소리 안내가 계속되는지, 전화가 오면 일시정지되는지
-- [ ] 다 되면 `main`에 합치기 (PR을 만들거나 `git merge`)
+- [ ] 다 되면 PR #1을 `main`에 합치기. 합친 뒤에는 `git checkout main && git pull`로 `main`에서 작업한다
 
 빌드 오류를 고칠 때는 오류 메시지 전체와 파일:줄을 Claude에게 그대로 붙여 넣으면 가장 빠르다.
 
